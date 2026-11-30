@@ -3,7 +3,7 @@
 // NeoForge 21.1 / Minecraft 1.21.1 variant. Shared sources live in mod/src/common; this project only holds the
 // loader shell (entry, config, network transport and client events) and the NeoForge mod metadata.
 plugins {
-    id("net.neoforged.moddev") version "2.0.148"
+    id("net.neoforged.moddev") version "2.0.149"
 }
 
 val mcVersion = "1.21.1"
