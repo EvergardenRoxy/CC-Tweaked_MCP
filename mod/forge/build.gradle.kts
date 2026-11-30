@@ -3,7 +3,7 @@
 // Forge 1.20.1 variant. Shared sources live in mod/src/common; this project only holds the loader shell
 // (entry, config, network transport and client events) and the Forge mod metadata.
 plugins {
-    id("net.neoforged.moddev.legacyforge") version "2.0.148"
+    id("net.neoforged.moddev.legacyforge") version "2.0.149"
 }
 
 val mcVersion = "1.20.1"
